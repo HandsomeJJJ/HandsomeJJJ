@@ -1,4 +1,5 @@
-### Hi there 👋 我是 HandsomeJJJ 
+### Hi there 👋 我是 HandsomeJJJ
+
 <div align="center">
   <div>
     <a href="https://github.com/HandsomeJJJ">
@@ -14,14 +15,17 @@
 </a>
 
 ### 🎓 关于我
-- 🧑‍💻 **27届 211院校 计算机硕士在读**
-- 📚 专注领域：**大语言模型 (LLM)**, **RAG 检索增强生成**, **前后端全栈开发** **AI Agent开发**
+
+- 🧑‍💻 曾经是小镇做题家，后来从人群中“脱颖而出”，成了全村的希望（主要是因为村里人不多）。
+- 🎓 靠着不懈努力，考上了211高校计算机硕士，预计2027年毕业。
+- 📚 专注领域：**大语言模型 (LLM)**, **RAG 检索增强生成**, **前后端全栈开发**, **AI Agent开发**
 - 🛠️ 正在研究：基于 Python 的 AI 应用开发 与 Spring Boot 微服务体系
-- 🌟 追求：代码如诗，系统如画。
+- 🌟 如今越学越清醒，深知自己还很菜，只想少走20年弯路，在线求富婆包养。
 
 ---
 
 ### 🛠️ 技术栈 (Skills)
+
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,java,pytorch,spring,mysql,redis,docker,vue,git,maven,linux,vscode" />
@@ -31,6 +35,7 @@
 ---
 
 ### 📊 GitHub 统计
+
 <div align="center">
   <table style="width:100%;">
     <tr>
@@ -52,6 +57,7 @@
 ---
 
 ### 🐍 贡献墙贪吃蛇 (Contribution Snake)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HandsomeJJJ/HandsomeJJJ/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HandsomeJJJ/HandsomeJJJ/output/github-contribution-grid-snake.svg">
@@ -63,8 +69,9 @@
 ---
 
 ### 🌌 寄语
+
 > 回首向来萧瑟处，归去，也无风雨也无晴。
-> 
+>
 > 在 211 硕研的学习生涯中，愿能与各位开发者共同进步，在技术的烟雨中步履不停。
 
 <p align="center">
