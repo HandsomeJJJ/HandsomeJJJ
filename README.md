@@ -1,5 +1,4 @@
-### Hi there 👋 我是 HandsomeJJJ (Haowei Jiang)
-
+### Hi there 👋 我是 HandsomeJJJ 
 <div align="center">
   <div>
     <a href="https://github.com/HandsomeJJJ">
@@ -16,7 +15,7 @@
 
 ### 🎓 关于我
 - 🧑‍💻 **27届 211院校 计算机硕士在读**
-- 📚 专注领域：**大语言模型 (LLM)**, **RAG 检索增强生成**, **后端架构设计**
+- 📚 专注领域：**大语言模型 (LLM)**, **RAG 检索增强生成**, **前后端全栈开发** **AI Agent开发**
 - 🛠️ 正在研究：基于 Python 的 AI 应用开发 与 Spring Boot 微服务体系
 - 🌟 追求：代码如诗，系统如画。
 
